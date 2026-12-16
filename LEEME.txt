@@ -1,0 +1,12 @@
+Preparación Pruebas Saber — proyecto Android WebView
+
+Este proyecto contiene la versión web actual embebida en assets/index.html y un contenedor Android para abrirla en pantalla completa.
+
+Para generar el APK:
+1. Instalar Android Studio y un JDK compatible (Android Studio incluye uno).
+2. Instalar Android SDK Platform 35 y Android Build Tools desde SDK Manager.
+3. Abrir esta carpeta como proyecto existente en Android Studio y permitir la sincronización de Gradle.
+4. Build > Build Bundle(s) / APK(s) > Build APK(s).
+5. Para distribuirlo, crear y custodiar una firma propia con Build > Generate Signed Bundle / APK.
+
+El archivo APK no se incluye porque este entorno no dispone de Android SDK, Gradle ni apksigner. Debe probarse en la pantalla Android real antes de distribuirse.
